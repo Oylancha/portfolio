@@ -118,6 +118,15 @@ img, video {
 /* ============================================
    BACKGROUND EFFECTS
    ============================================ */
+.matrix-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
 .bg-grid {
   position: fixed;
   inset: 0;
@@ -350,6 +359,26 @@ img, video {
 .hero__content {
   max-width: 720px;
   text-align: center;
+  position: relative;
+  z-index: 3;
+  transition: opacity 0.15s ease-out, transform 0.15s ease-out, filter 0.15s ease-out;
+  will-change: opacity, transform, filter;
+}
+
+.hero.matrix-active .hero__terminal {
+  box-shadow:
+    0 4px 24px rgba(0, 0, 0, 0.4),
+    0 0 35px rgba(59, 206, 126, 0.3);
+  border-color: rgba(59, 206, 126, 0.6);
+}
+
+.hero.matrix-active .btn--primary {
+  box-shadow: 0 0 25px rgba(59, 206, 126, 0.6);
+}
+
+.hero.matrix-active .btn--ghost {
+  border-color: var(--c-accent);
+  box-shadow: 0 0 20px rgba(59, 206, 126, 0.4);
 }
 
 .hero__terminal {
@@ -476,6 +505,14 @@ img, video {
   text-transform: uppercase;
   letter-spacing: 0.15em;
   animation: scrollBounce 2s ease-in-out infinite;
+  z-index: 3;
+  cursor: pointer;
+  transition: opacity 0.15s ease-out, transform 0.15s ease-out, color var(--transition-fast);
+  will-change: opacity, transform;
+}
+
+.hero__scroll-indicator:hover {
+  color: var(--c-accent);
 }
 
 .hero__scroll-line {
@@ -584,22 +621,26 @@ img, video {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: var(--space-xl);
+  max-width: 1020px;
+  margin: 0 auto;
 }
 
 .project-card {
   background: var(--c-bg-card);
   border: 1px solid var(--c-border);
-  border-radius: var(--radius-lg);
+  border-radius: 24px;
   overflow: hidden;
+  isolation: isolate;
   transition: all var(--transition-base);
   position: relative;
+  z-index: 2;
 }
 
 .project-card::before {
   content: '';
   position: absolute;
   inset: 0;
-  border-radius: var(--radius-lg);
+  border-radius: 24px;
   padding: 1px;
   background: linear-gradient(135deg, transparent, var(--c-accent-dim), transparent);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -674,7 +715,7 @@ img, video {
 }
 
 .project-card__content {
-  padding: var(--space-xl);
+  padding: 1.35rem;
 }
 
 .project-card__tags {
@@ -772,6 +813,8 @@ img, video {
   background: var(--c-bg-card);
   border: 1px solid var(--c-border);
   border-radius: var(--radius-lg);
+  position: relative;
+  z-index: 2;
 }
 
 .stat {
@@ -846,6 +889,8 @@ img, video {
   background: var(--c-bg-card);
   overflow: hidden;
   transition: border-color var(--transition-base), box-shadow var(--transition-base);
+  position: relative;
+  z-index: 2;
 }
 
 .accordion:hover {
@@ -879,8 +924,18 @@ img, video {
 }
 
 .accordion__icon {
-  font-size: var(--fs-xl);
-  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-accent);
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  transition: transform var(--transition-base);
+}
+
+.accordion__trigger:hover .accordion__icon {
+  transform: scale(1.1);
 }
 
 .accordion__title {
@@ -982,6 +1037,8 @@ img, video {
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
   text-align: center;
+  position: relative;
+  z-index: 2;
 }
 
 .contact-card:hover {
@@ -1199,6 +1256,8 @@ img, video {
 @media (max-width: 900px) {
   .projects__grid {
     grid-template-columns: 1fr;
+    max-width: 500px;
+    margin: 0 auto;
   }
 
   .hero__title {
