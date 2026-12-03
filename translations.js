@@ -6,6 +6,7 @@ const translations = {
     "nav-contact": "Contact",
 
     // Hero
+    "hero-title": "Hi, I'm <span class=\"hero__name\">Islam</span>",
     "hero-subtitle": "Developer & Creator",
     "hero-desc": "I build apps, games, and websites — turning ideas into digital experiences.",
     "hero-btn-projects": "<span class=\"btn__icon\">&#9654;</span> View Projects",
@@ -25,6 +26,10 @@ const translations = {
     "tag-website": "Website",
     "tag-business": "Business",
     "tag-personal": "Personal",
+    "tag-management": "Management",
+    "tag-platform": "Platform",
+    "tag-literary": "Literary Translation",
+    "tag-fullstack": "Full-Stack",
 
     // Project: NenanMott
     "proj-nenanmott-desc": "NenanMott is an independent capstone project engineered to address the systematic lack of digital educational infrastructure for the Chechen language. The primary objective was to design an offline-first, highly responsive mobile architecture capable of handling complex spaced-repetition algorithms (SRS), dynamic multimedia generation (Text-to-Speech), and cross-orthography mappings (Cyrillic to Latin), all while maintaining a seamless user experience.",
@@ -36,10 +41,17 @@ const translations = {
     "proj-ikies-desc": "A modern, professional business website built during an internship. Designed with a clean, user-friendly interface to present the company's services and identity.",
 
     // Project: Bulat
+    "proj-bulat-title": "Bulat's Website",
     "proj-bulat-desc": "A personal website designed and developed for my father, showcasing his professional profile and work with an elegant, modern layout.",
+
+    // Project: NoxčiynŽajničuö
+    "proj-nb-subtitle": "Crowdsourced Literary Translation Platform",
+    "proj-nb-card-desc": "A crowdsourced literary translation platform where a community refines automated book drafts into Chechen paragraph by paragraph through reputation-weighted consensus.",
 
     "proj-link-source": "Source",
     "proj-link-live": "Live Site",
+    "proj-link-telegram": "Open in Telegram",
+    "proj-link-webapp": "Web App",
 
     // About
     "sec-about-label": "// about",
@@ -93,8 +105,14 @@ const translations = {
     "proj-sec-overview": "Project Overview",
     "proj-sec-features": "Key Features",
     "proj-sec-tech": "Technologies Used",
+    "proj-sec-gallery": "Project Gallery",
+    "proj-gallery-hint": "Use arrows or thumbnails to browse",
 
-    // Project Pages Features (Placeholders)
+    // Project Pages Features
+    "proj-nenanmott-access-title": "Live Access & Platforms",
+    "proj-nenanmott-access-tg": "<strong>Telegram Mini App (Main Idea):</strong> Designed primarily for seamless use directly inside Telegram at <a href=\"https://t.me/NenanMottAppBot/app\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">t.me/NenanMottAppBot/app</a>.",
+    "proj-nenanmott-access-web": "<strong>Global Web App:</strong> Hosted on Vercel for global browser access at <a href=\"https://nenan-mott.vercel.app/\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">nenan-mott.vercel.app</a>.",
+    "proj-nenanmott-access-mobile": "<strong>Native Mobile (Coming Later):</strong> The Flutter version will be published on the Apple App Store and Google Play Market in a later release.",
     "proj-nenanmott-arch-title": "System Architecture & Data Flow",
     "proj-nenanmott-arch-p1": "The platform utilizes a robust, decoupled architecture separating local data processing and state management from external cloud and AI microservices. The Flutter client heavily relies on a local SQLite database for instantaneous data retrieval and offline capability.",
     "proj-nenanmott-arch-li1": "<strong>Local Processing:</strong> State changes immediately update local SRS metrics via the SpacedRepetitionService.",
@@ -114,7 +132,13 @@ const translations = {
     "proj-ikies-feat2": "Optimized performance and fast load times for business users.",
     
     "proj-bulat-feat1": "Elegant portfolio layout showcasing architectural projects.",
-    "proj-bulat-feat2": "Custom contact forms and professional biography section."
+    "proj-bulat-feat2": "Custom contact forms and professional biography section.",
+
+    "proj-nb-overview": "I built this platform because there is a real shortage of books translated into Chechen. Machine translation alone can give you a rough draft, especially for literary texts, but it misses idioms, tone, and cultural context. At the same time, translating a whole book by yourself takes months. I wanted a space where a community could take a book, start from an automated draft, and collaboratively refine it paragraph by paragraph into something genuinely worth reading.",
+    "proj-nb-how-title": "How It Works",
+    "proj-nb-how-p": "You can upload a book (or prepare one with the included CLI tool), and the platform automatically detects chapters, breaks the text into aligned paragraphs, and seeds an initial draft. From there, readers can open a side-by-side bilingual reader, while contributors can jump into the translation workspace to propose better phrasing, maintain a shared glossary, and reuse consistent terms through translation memory. Instead of one person deciding everything, edits go through a reputation-weighted voting system—once a translation reaches quorum and confidence thresholds, it locks in as the canonical version. Finished books can be exported in EPUB, PDF, FB2, HTML, and standard localization formats like TMX and JSON.",
+    "proj-nb-hood-title": "Under the Hood",
+    "proj-nb-hood-p": "The backend is built with FastAPI and async SQLAlchemy on PostgreSQL, with Redis and Celery handling background tasks like consensus sweeps and book exports. Authentication uses HttpOnly JWT cookies with rotating refresh tokens, and sensitive user data is protected with AES-256-GCM encryption and blind indexing. The whole stack runs in Docker Compose with a lightweight vanilla JS frontend localized into English, Russian, and Chechen."
   },
   ru: {
     // Navigation
@@ -123,6 +147,7 @@ const translations = {
     "nav-contact": "Контакты",
 
     // Hero
+    "hero-title": "Привет, я <span class=\"hero__name\">Ислам</span>",
     "hero-subtitle": "Разработчик & Творец",
     "hero-desc": "Я создаю приложения, игры и веб-сайты, превращая идеи в цифровой опыт.",
     "hero-btn-projects": "<span class=\"btn__icon\">&#9654;</span> Смотреть Проекты",
@@ -142,15 +167,24 @@ const translations = {
     "tag-website": "Веб-сайт",
     "tag-business": "Бизнес",
     "tag-personal": "Личное",
+    "tag-management": "Менеджмент",
+    "tag-platform": "Платформа",
+    "tag-literary": "Литературный перевод",
+    "tag-fullstack": "Full-Stack",
 
     // Project Descriptions
-    "proj-nenanmott-desc": "NenanMott is an independent capstone project engineered to address the systematic lack of digital educational infrastructure for the Chechen language. The primary objective was to design an offline-first, highly responsive mobile architecture capable of handling complex spaced-repetition algorithms (SRS), dynamic multimedia generation (Text-to-Speech), and cross-orthography mappings (Cyrillic to Latin), all while maintaining a seamless user experience.",
+    "proj-nenanmott-desc": "NenanMott — независимый дипломный проект, созданный для решения проблемы нехватки цифровой образовательной инфраструктуры для чеченского языка. Главной целью стала разработка отзывчивой архитектуры с поддержкой офлайн-режима, способной обрабатывать алгоритмы интервального повторения (SRS), динамическую генерацию аудио (Text-to-Speech) и двустороннее сопоставление орфографии (кириллица и латиница) при сохранении плавного пользовательского опыта.",
     "proj-roadcafe-desc": "Увлекательная игра о придорожном кафе, где игроки управляют и строят собственное кафе, обслуживая клиентов в веселой обстановке.",
     "proj-ikies-desc": "Современный бизнес-сайт, созданный во время стажировки. Разработан с чистым интерфейсом для представления услуг компании.",
+    "proj-bulat-title": "Сайт Булата",
     "proj-bulat-desc": "Личный веб-сайт, разработанный для моего отца, демонстрирующий его профессиональный профиль и работу в элегантном дизайне.",
+    "proj-nb-subtitle": "Краудсорсинговая платформа для перевода книг",
+    "proj-nb-card-desc": "Краудсорсинговая платформа для литературного перевода, где сообщество поэтапно дорабатывает автоматические черновики книг на чеченском языке через систему голосования с учётом репутации.",
 
     "proj-link-source": "Исходный код",
     "proj-link-live": "Сайт",
+    "proj-link-telegram": "Открыть в Telegram",
+    "proj-link-webapp": "Веб-приложение",
 
     // About
     "sec-about-label": "// обо мне",
@@ -204,19 +238,25 @@ const translations = {
     "proj-sec-overview": "Обзор проекта",
     "proj-sec-features": "Ключевые особенности",
     "proj-sec-tech": "Используемые технологии",
+    "proj-sec-gallery": "Галерея проекта",
+    "proj-gallery-hint": "Используйте стрелки или миниатюры для просмотра",
 
-    // Project Pages Features (Placeholders)
-    "proj-nenanmott-arch-title": "System Architecture & Data Flow",
-    "proj-nenanmott-arch-p1": "The platform utilizes a robust, decoupled architecture separating local data processing and state management from external cloud and AI microservices. The Flutter client heavily relies on a local SQLite database for instantaneous data retrieval and offline capability.",
-    "proj-nenanmott-arch-li1": "<strong>Local Processing:</strong> State changes immediately update local SRS metrics via the SpacedRepetitionService.",
-    "proj-nenanmott-arch-li2": "<strong>Microservice Integration:</strong> Custom Hugging Face endpoint (mms-tts-che) is asynchronously pinged for TTS, returning an MP3 byte stream cached locally to prevent redundant calls.",
-    "proj-nenanmott-arch-li3": "<strong>Cloud Synchronization:</strong> Encrypted SQLite database backups are pushed to Firebase Storage, linked to the user's Google Auth UID.",
-    "proj-nenanmott-eng-title": "Engineering & Algorithmic Challenges",
-    "proj-nenanmott-eng-li1": "<strong>Spaced Repetition System (SRS):</strong> Built a custom interval-based algorithm mathematically calculating optimal review times, graduating words through complex state layers (newWord -> learning -> reviewing -> learned).",
-    "proj-nenanmott-eng-li2": "<strong>Orthographic Mapping:</strong> Implemented an AlphabetProvider that dynamically parses and maps dictionary entries between Cyrillic (Нохчийн) and Latin (Noxçiyn) representations in real-time.",
-    "proj-nenanmott-eng-li3": "<strong>Acoustic Model Integration:</strong> Engineered a bridge to a Massively Multilingual Speech (MMS) model hosted on Hugging Face, handling raw byte-stream conversions, asynchronous file I/O, and concurrent audio playback.",
-    "proj-nenanmott-future-title": "Future Research Focus",
-    "proj-nenanmott-future-p1": "The next evolution of this project involves migrating the external Hugging Face TTS microservice to an on-device, lightweight local inference model for 100% offline capability. I also plan to develop a custom NLP lemmatizer to detect Chechen word roots and expand data pipelines for other Caucasian languages.",
+    // Project Pages Features
+    "proj-nenanmott-access-title": "Доступ и платформы",
+    "proj-nenanmott-access-tg": "<strong>Telegram Mini App (основная идея):</strong> Приложение разработано в первую очередь для удобного использования прямо внутри Telegram: <a href=\"https://t.me/NenanMottAppBot/app\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">t.me/NenanMottAppBot/app</a>.",
+    "proj-nenanmott-access-web": "<strong>Глобальное веб-приложение:</strong> Развёрнуто на Vercel для доступа из любого браузера по всему миру: <a href=\"https://nenan-mott.vercel.app/\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">nenan-mott.vercel.app</a>.",
+    "proj-nenanmott-access-mobile": "<strong>Мобильные приложения (скоро):</strong> Нативная версия на Flutter будет опубликована в App Store и Google Play Market позже.",
+    "proj-nenanmott-arch-title": "Архитектура системы и потоки данных",
+    "proj-nenanmott-arch-p1": "Платформа использует надёжную модульную архитектуру, отделяющую локальную обработку данных и управление состоянием от внешних облачных и ИИ-микросервисов. Клиент на Flutter опирается на локальную базу данных SQLite для мгновенного доступа к данным и работы в офлайн-режиме.",
+    "proj-nenanmott-arch-li1": "<strong>Локальная обработка:</strong> Изменения состояния мгновенно обновляют локальные метрики интервального повторения через SpacedRepetitionService.",
+    "proj-nenanmott-arch-li2": "<strong>Интеграция микросервисов:</strong> Пользовательский эндпоинт на Hugging Face (mms-tts-che) асинхронно запрашивается для синтеза речи (TTS) и возвращает поток MP3-байтов, который кэшируется локально для предотвращения повторных запросов.",
+    "proj-nenanmott-arch-li3": "<strong>Облачная синхронизация:</strong> Зашифрованные резервные копии базы данных SQLite отправляются в Firebase Storage и привязываются к Google Auth UID пользователя.",
+    "proj-nenanmott-eng-title": "Инженерные и алгоритмические задачи",
+    "proj-nenanmott-eng-li1": "<strong>Система интервального повторения (SRS):</strong> Разработан собственный интервальный алгоритм, математически рассчитывающий оптимальное время повторения и переводящий слова через сложные состояния (newWord &rarr; learning &rarr; reviewing &rarr; learned).",
+    "proj-nenanmott-eng-li2": "<strong>Сопоставление орфографии:</strong> Реализован провайдер AlphabetProvider, динамически обрабатывающий и сопоставляющий словарные статьи между кириллицей (Нохчийн) и латиницей (Noxçiyn) в реальном времени.",
+    "proj-nenanmott-eng-li3": "<strong>Интеграция акустической модели:</strong> Построен мост к модели Massively Multilingual Speech (MMS) на Hugging Face с обработкой байтовых потоков, асинхронным файловым вводом-выводом и одновременным воспроизведением аудио.",
+    "proj-nenanmott-future-title": "Направления будущих исследований",
+    "proj-nenanmott-future-p1": "Следующим этапом развития проекта станет перенос внешнего микросервиса TTS с Hugging Face на лёгкую локальную модель на устройстве для 100% автономной работы. Также планируется разработка собственного NLP-лемматизатора для определения корней чеченских слов и расширение пайплайнов данных для других кавказских языков.",
     
     "proj-roadcafe-feat1": "Динамичное управление клиентами и механика обслуживания.",
     "proj-roadcafe-feat2": "Возможности улучшения кафе и расширения бизнеса.",
@@ -225,7 +265,13 @@ const translations = {
     "proj-ikies-feat2": "Оптимизированная производительность и быстрая загрузка.",
     
     "proj-bulat-feat1": "Элегантный макет портфолио, демонстрирующий архитектурные проекты.",
-    "proj-bulat-feat2": "Пользовательские формы связи и раздел профессиональной биографии."
+    "proj-bulat-feat2": "Пользовательские формы связи и раздел профессиональной биографии.",
+
+    "proj-nb-overview": "Я создал этот проект из-за острой нехватки книг на чеченском языке. Обычный машинный перевод даёт лишь черновик — особенно в художественной литературе, где теряются идиомы, интонация и контекст. При этом переводить целую книгу в одиночку слишком долго. Мне хотелось сделать площадку, где сообщество может взять книгу, оттолкнуться от автоматического черновика и вместе, абзац за абзацем, довести текст до живого и качественного литературного перевода.",
+    "proj-nb-how-title": "Как это работает",
+    "proj-nb-how-p": "Книгу можно загрузить напрямую или подготовить через встроенный CLI-инструмент — система сама определит главы, разобьёт текст на связанные абзацы и создаст базовый перевод. Читатели могут открывать параллельный двуязычный ридер, а участники — предлагать свои варианты в рабочем пространстве, вести общий глоссарий и опираться на память переводов (TM). Лучшая версия выбирается не случайно, а через систему голосования с учётом репутации: когда вариант набирает нужный кворум и порог уверенности, он автоматически утверждается как канонический. Готовую книгу можно экспортировать в EPUB, PDF, FB2, HTML, а также в JSON, CSV и TMX.",
+    "proj-nb-hood-title": "Техническая часть",
+    "proj-nb-hood-p": "Бэкенд написан на FastAPI с асинхронным SQLAlchemy и PostgreSQL, а фоновые задачи — расчёт консенсуса и сборка экспортов — вынесены в Celery и Redis. Авторизация работает через HttpOnly JWT-куки с ротацией refresh-токенов, а персональные данные шифруются через AES-256-GCM со слепым индексированием. Всё упаковано в Docker Compose, а интерфейс на чистом JS переведён на чеченский, русский и английский языки."
   },
   tr: {
     // Navigation
@@ -234,6 +280,7 @@ const translations = {
     "nav-contact": "İletişim",
 
     // Hero
+    "hero-title": "Merhaba, ben <span class=\"hero__name\">İslam</span>",
     "hero-subtitle": "Geliştirici & Yaratıcı",
     "hero-desc": "Fikirleri dijital deneyimlere dönüştürerek uygulamalar, oyunlar ve web siteleri oluşturuyorum.",
     "hero-btn-projects": "<span class=\"btn__icon\">&#9654;</span> Projeleri Gör",
@@ -253,15 +300,24 @@ const translations = {
     "tag-website": "Web Sitesi",
     "tag-business": "Kurumsal",
     "tag-personal": "Kişisel",
+    "tag-management": "Yönetim",
+    "tag-platform": "Platform",
+    "tag-literary": "Edebi Çeviri",
+    "tag-fullstack": "Full-Stack",
 
     // Project Descriptions
-    "proj-nenanmott-desc": "NenanMott is an independent capstone project engineered to address the systematic lack of digital educational infrastructure for the Chechen language. The primary objective was to design an offline-first, highly responsive mobile architecture capable of handling complex spaced-repetition algorithms (SRS), dynamic multimedia generation (Text-to-Speech), and cross-orthography mappings (Cyrillic to Latin), all while maintaining a seamless user experience.",
+    "proj-nenanmott-desc": "NenanMott, Çeçence için dijital eğitim altyapısındaki sistematik eksikliği gidermek amacıyla geliştirilmiş bağımsız bir bitirme projesidir. Temel hedef; karmaşık aralıklı tekrar algoritmalarını (SRS), dinamik ses sentezini (Text-to-Speech) ve Kiril-Latin alfabe eşleştirmesini kesintisiz bir kullanıcı deneyimiyle sunan, çevrimdışı öncelikli ve yüksek performanslı bir mimari tasarlamaktı.",
     "proj-roadcafe-desc": "Oyuncuların eğlenceli ve interaktif bir ortamda kendi yol kenarı kafelerini yönettikleri ve inşa ettikleri ilgi çekici bir oyun.",
     "proj-ikies-desc": "Bir staj sırasında oluşturulan modern, profesyonel bir kurumsal web sitesi. Şirketin hizmetlerini ve kimliğini sunmak için temiz bir arayüzle tasarlandı.",
+    "proj-bulat-title": "Bulat'ın Web Sitesi",
     "proj-bulat-desc": "Babam için tasarlanıp geliştirilen, zarif ve modern bir düzen ile profesyonel profilini ve çalışmalarını sergileyen kişisel bir web sitesi.",
+    "proj-nb-subtitle": "Topluluk Destekli Edebiyat Çeviri Platformu",
+    "proj-nb-card-desc": "Bir topluluğun otomatik kitap taslaklarını paragraf paragraf tartışıp itibar ağırlıklı oylama ile Çeçenceye kazandırdığı iş birliğine dayalı edebiyat çeviri platformu.",
 
     "proj-link-source": "Kaynak Kodu",
     "proj-link-live": "Canlı Site",
+    "proj-link-telegram": "Telegram'da Aç",
+    "proj-link-webapp": "Web Uygulaması",
 
     // About
     "sec-about-label": "// hakkımda",
@@ -315,19 +371,25 @@ const translations = {
     "proj-sec-overview": "Proje Genel Bakış",
     "proj-sec-features": "Temel Özellikler",
     "proj-sec-tech": "Kullanılan Teknolojiler",
+    "proj-sec-gallery": "Proje Galerisi",
+    "proj-gallery-hint": "Gezinmek için okları veya küçük resimleri kullanın",
 
-    // Project Pages Features (Placeholders)
-    "proj-nenanmott-arch-title": "System Architecture & Data Flow",
-    "proj-nenanmott-arch-p1": "The platform utilizes a robust, decoupled architecture separating local data processing and state management from external cloud and AI microservices. The Flutter client heavily relies on a local SQLite database for instantaneous data retrieval and offline capability.",
-    "proj-nenanmott-arch-li1": "<strong>Local Processing:</strong> State changes immediately update local SRS metrics via the SpacedRepetitionService.",
-    "proj-nenanmott-arch-li2": "<strong>Microservice Integration:</strong> Custom Hugging Face endpoint (mms-tts-che) is asynchronously pinged for TTS, returning an MP3 byte stream cached locally to prevent redundant calls.",
-    "proj-nenanmott-arch-li3": "<strong>Cloud Synchronization:</strong> Encrypted SQLite database backups are pushed to Firebase Storage, linked to the user's Google Auth UID.",
-    "proj-nenanmott-eng-title": "Engineering & Algorithmic Challenges",
-    "proj-nenanmott-eng-li1": "<strong>Spaced Repetition System (SRS):</strong> Built a custom interval-based algorithm mathematically calculating optimal review times, graduating words through complex state layers (newWord -> learning -> reviewing -> learned).",
-    "proj-nenanmott-eng-li2": "<strong>Orthographic Mapping:</strong> Implemented an AlphabetProvider that dynamically parses and maps dictionary entries between Cyrillic (Нохчийн) and Latin (Noxçiyn) representations in real-time.",
-    "proj-nenanmott-eng-li3": "<strong>Acoustic Model Integration:</strong> Engineered a bridge to a Massively Multilingual Speech (MMS) model hosted on Hugging Face, handling raw byte-stream conversions, asynchronous file I/O, and concurrent audio playback.",
-    "proj-nenanmott-future-title": "Future Research Focus",
-    "proj-nenanmott-future-p1": "The next evolution of this project involves migrating the external Hugging Face TTS microservice to an on-device, lightweight local inference model for 100% offline capability. I also plan to develop a custom NLP lemmatizer to detect Chechen word roots and expand data pipelines for other Caucasian languages.",
+    // Project Pages Features
+    "proj-nenanmott-access-title": "Canlı Erişim ve Platformlar",
+    "proj-nenanmott-access-tg": "<strong>Telegram Mini App (Ana Fikir):</strong> Öncelikli olarak doğrudan Telegram içinde sorunsuz kullanım için tasarlandı: <a href=\"https://t.me/NenanMottAppBot/app\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">t.me/NenanMottAppBot/app</a>.",
+    "proj-nenanmott-access-web": "<strong>Küresel Web Uygulaması:</strong> Dünya çapında tarayıcı erişimi için Vercel üzerinde barındırılıyor: <a href=\"https://nenan-mott.vercel.app/\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--c-accent); text-decoration: underline;\">nenan-mott.vercel.app</a>.",
+    "proj-nenanmott-access-mobile": "<strong>Mobil Uygulamalar (Yakında):</strong> Flutter sürümü daha sonraki bir aşamada App Store ve Google Play Market'te yayınlanacak.",
+    "proj-nenanmott-arch-title": "Sistem Mimarisi ve Veri Akışı",
+    "proj-nenanmott-arch-p1": "Platform, yerel veri işleme ve durum yönetimini harici bulut ve yapay zeka mikro servislerinden ayıran sağlam, modüler bir mimari kullanır. Flutter istemcisi, anlık veri erişimi ve çevrimdışı çalışma için yerel SQLite veritabanına dayanır.",
+    "proj-nenanmott-arch-li1": "<strong>Yerel İşleme:</strong> Durum değişiklikleri SpacedRepetitionService üzerinden yerel aralıklı tekrar metriklerini anında günceller.",
+    "proj-nenanmott-arch-li2": "<strong>Mikro Servis Entegrasyonu:</strong> Metinden sese dönüştürme (TTS) için özel Hugging Face uç noktası (mms-tts-che) asenkron olarak çağrılır ve gereksiz istekleri önlemek için dönen MP3 bayt akışı yerel olarak önbelleğe alınır.",
+    "proj-nenanmott-arch-li3": "<strong>Bulut Senkronizasyonu:</strong> Şifrelenmiş SQLite veritabanı yedekleri, kullanıcının Google Auth UID'sine bağlı olarak Firebase Storage'a gönderilir.",
+    "proj-nenanmott-eng-title": "Mühendislik ve Algoritmik Zorluklar",
+    "proj-nenanmott-eng-li1": "<strong>Aralıklı Tekrar Sistemi (SRS):</strong> En uygun tekrar zamanlarını matematiksel olarak hesaplayan ve kelimeleri aşamalı durum katmanlarından (newWord &rarr; learning &rarr; reviewing &rarr; learned) geçiren özel bir algoritma geliştirildi.",
+    "proj-nenanmott-eng-li2": "<strong>Alfabe Eşleştirme:</strong> Sözlük kayıtlarını Kiril (Нохчийн) ve Latin (Noxçiyn) alfabeleri arasında gerçek zamanlı ve dinamik olarak dönüştüren AlphabetProvider geliştirildi.",
+    "proj-nenanmott-eng-li3": "<strong>Akustik Model Entegrasyonu:</strong> Hugging Face üzerinde barındırılan Massively Multilingual Speech (MMS) modeline ham bayt akışı dönüşümü, asenkron dosya G/Ç ve eşzamanlı ses oynatmayı yöneten bir köprü kuruldu.",
+    "proj-nenanmott-future-title": "Gelecek Araştırma Odağı",
+    "proj-nenanmott-future-p1": "Bu projenin bir sonraki aşaması, %100 çevrimdışı çalışabilirlik için harici Hugging Face TTS mikro servisini cihaz üzerinde çalışan hafif bir yerel çıkarım modeline taşımayı içeriyor. Ayrıca Çeçence kelime köklerini tespit eden özel bir NLP lemmatizer geliştirmeyi ve veri hatlarını diğer Kafkas dillerine genişletmeyi planlıyorum.",
     
     "proj-roadcafe-feat1": "Dinamik müşteri yönetimi ve servis mekanikleri.",
     "proj-roadcafe-feat2": "Kafe yükseltmeleri ve iş genişletme seçenekleri.",
@@ -336,6 +398,12 @@ const translations = {
     "proj-ikies-feat2": "İş kullanıcıları için optimize edilmiş performans ve hızlı yükleme süreleri.",
     
     "proj-bulat-feat1": "Mimari projeleri sergileyen zarif portföy düzeni.",
-    "proj-bulat-feat2": "Özel iletişim formları ve profesyonel biyografi bölümü."
+    "proj-bulat-feat2": "Özel iletişim formları ve profesyonel biyografi bölümü.",
+
+    "proj-nb-overview": "Bu platformu Çeçenceye çevrilmiş kitapların ciddi eksikliğinden dolayı geliştirdim. Makine çevirisi tek başına yalnızca kaba bir taslak sunuyor; özellikle edebi metinlerde deyimler, üslup ve kültürel bağlam kayboluyor. Öte yandan bir kitabı tek başına çevirmek aylar sürüyor. Ben de bir topluluğun kitabı otomatik bir taslaktan alıp paragraf paragraf tartışarak gerçekten okunabilir bir esere dönüştürebileceği bir alan kurmak istedim.",
+    "proj-nb-how-title": "Nasıl Çalışır",
+    "proj-nb-how-p": "Bir kitabı doğrudan yükleyebilir veya projedeki CLI aracıyla hazırlayabilirsiniz; sistem bölümleri otomatik algılar, metni hizalanmış paragraflara böler ve ilk taslağı oluşturur. Okuyucular yan yana iki dilli okuyucuyu kullanabilirken, katkıda bulunanlar çeviri çalışma alanında daha iyi ifadeler önerebilir, ortak sözlük tutabilir ve çeviri belleğinden (TM) yararlanabilir. Tek bir kişinin karar vermesi yerine, öneriler itibar ağırlıklı bir oylama sisteminden geçer; yeterli çoğunluk ve güven eşiği sağlandığında en iyi çeviri otomatik olarak onaylanır. Tamamlanan kitaplar EPUB, PDF, FB2, HTML ve TMX/JSON gibi formatlarda dışa aktarılabilir.",
+    "proj-nb-hood-title": "Teknik Detaylar",
+    "proj-nb-hood-p": "Arka uç FastAPI, asenkron SQLAlchemy ve PostgreSQL üzerine kurulu; uzlaşı değerlendirmeleri ve kitap dışa aktarımları gibi arka plan işleri Celery ve Redis üzerinden yürütülüyor. Kimlik doğrulama HttpOnly JWT çerezleri ve yenilenen refresh token'larla sağlanıyor, hassas kullanıcı verileri ise AES-256-GCM şifreleme ve kör indeksleme ile korunuyor. Tüm sistem Docker Compose ile çalışıyor ve sade JavaScript ile geliştirilen arayüz İngilizce, Rusça ve Çeçence dillerini destekliyor."
   }
 };

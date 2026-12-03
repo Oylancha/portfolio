@@ -1,0 +1,43 @@
+================================================================================
+ENGLISH
+================================================================================
+
+NoxčiynŽajničuö — Crowdsourced Literary Translation Platform
+
+I built this platform because there is a real shortage of books translated into Chechen. Machine translation alone can give you a rough draft, especially for literary texts, but it misses idioms, tone, and cultural context. At the same time, translating a whole book by yourself takes months. I wanted a space where a community could take a book, start from an automated draft, and collaboratively refine it paragraph by paragraph into something genuinely worth reading.
+
+How it works:
+You can upload a book (or prepare one with the included CLI tool), and the platform automatically detects chapters, breaks the text into aligned paragraphs, and seeds an initial draft. From there, readers can open a side-by-side bilingual reader, while contributors can jump into the translation workspace to propose better phrasing, maintain a shared glossary, and reuse consistent terms through translation memory. Instead of one person deciding everything, edits go through a reputation-weighted voting system—once a translation reaches quorum and confidence thresholds, it locks in as the canonical version. Finished books can be exported in EPUB, PDF, FB2, HTML, and standard localization formats like TMX and JSON.
+
+Under the hood:
+The backend is built with FastAPI and async SQLAlchemy on PostgreSQL, with Redis and Celery handling background tasks like consensus sweeps and book exports. Authentication uses HttpOnly JWT cookies with rotating refresh tokens, and sensitive user data is protected with AES-256-GCM encryption and blind indexing. The whole stack runs in Docker Compose with a lightweight vanilla JS frontend localized into English, Russian, and Chechen.
+
+
+================================================================================
+RUSSIAN (РУССКИЙ)
+================================================================================
+
+NoxčiynŽajničuö — краудсорсинговая платформа для перевода книг
+
+Я создал этот проект из-за острой нехватки книг на чеченском языке. Обычный машинный перевод даёт лишь черновик — особенно в художественной литературе, где теряются идиомы, интонация и контекст. При этом переводить целую книгу в одиночку слишком долго. Мне хотелось сделать площадку, где сообщество может взять книгу, оттолкнуться от автоматического черновика и вместе, абзац за абзацем, довести текст до живого и качественного литературного перевода.
+
+Как это работает:
+Книгу можно загрузить напрямую или подготовить через встроенный CLI-инструмент — система сама определит главы, разобьёт текст на связанные абзацы и создаст базовый перевод. Читатели могут открывать параллельный двуязычный ридер, а участники — предлагать свои варианты в рабочем пространстве, вести общий глоссарий и опираться на память переводов (TM). Лучшая версия выбирается не случайно, а через систему голосования с учётом репутации: когда вариант набирает нужный кворум и порог уверенности, он автоматически утверждается как канонический. Готовую книгу можно экспортировать в EPUB, PDF, FB2, HTML, а также в JSON, CSV и TMX.
+
+Техническая часть:
+Бэкенд написан на FastAPI с асинхронным SQLAlchemy и PostgreSQL, а фоновые задачи — расчёт консенсуса и сборка экспортов — вынесены в Celery и Redis. Авторизация работает через HttpOnly JWT-куки с ротацией refresh-токенов, а персональные данные шифруются через AES-256-GCM со слепым индексированием. Всё упаковано в Docker Compose, а интерфейс на чистом JS переведён на чеченский, русский и английский языки.
+
+
+================================================================================
+TURKISH (TÜRKÇE)
+================================================================================
+
+NoxčiynŽajničuö — Topluluk Destekli Edebiyat Çeviri Platformu
+
+Bu platformu Çeçenceye çevrilmiş kitapların ciddi eksikliğinden dolayı geliştirdim. Makine çevirisi tek başına yalnızca kaba bir taslak sunuyor; özellikle edebi metinlerde deyimler, üslup ve kültürel bağlam kayboluyor. Öte yandan bir kitabı tek başına çevirmek aylar sürüyor. Ben de bir topluluğun kitabı otomatik bir taslaktan alıp paragraf paragraf tartışarak gerçekten okunabilir bir esere dönüştürebileceği bir alan kurmak istedim.
+
+Nasıl çalışır:
+Bir kitabı doğrudan yükleyebilir veya projedeki CLI aracıyla hazırlayabilirsiniz; sistem bölümleri otomatik algılar, metni hizalanmış paragraflara böler ve ilk taslağı oluşturur. Okuyucular yan yana iki dilli okuyucuyu kullanabilirken, katkıda bulunanlar çeviri çalışma alanında daha iyi ifadeler önerebilir, ortak sözlük tutabilir ve çeviri belleğinden (TM) yararlanabilir. Tek bir kişinin karar vermesi yerine, öneriler itibar ağırlıklı bir oylama sisteminden geçer; yeterli çoğunluk ve güven eşiği sağlandığında en iyi çeviri otomatik olarak onaylanır. Tamamlanan kitaplar EPUB, PDF, FB2, HTML ve TMX/JSON gibi formatlarda dışa aktarılabilir.
+
+Teknik detaylar:
+Arka uç FastAPI, asenkron SQLAlchemy ve PostgreSQL üzerine kurulu; uzlaşı değerlendirmeleri ve kitap dışa aktarımları gibi arka plan işleri Celery ve Redis üzerinden yürütülüyor. Kimlik doğrulama HttpOnly JWT çerezleri ve yenilenen refresh token'larla sağlanıyor, hassas kullanıcı verileri ise AES-256-GCM şifreleme ve kör indeksleme ile korunuyor. Tüm sistem Docker Compose ile çalışıyor ve sade JavaScript ile geliştirilen arayüz İngilizce, Rusça ve Çeçence dillerini destekliyor.

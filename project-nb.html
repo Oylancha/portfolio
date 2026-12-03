@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NoxčiynŽajničuö Project | Islam's Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav__content">
+      <div class="nav__logo">
+        <a href="index.html" class="nav__logo-name" style="text-decoration:none; color:inherit;">islam.dev</a>
+      </div>
+      <div class="nav__links">
+        <a href="index.html#projects" class="nav__link" data-i18n="nav-projects">Projects</a>
+        <a href="index.html#about" class="nav__link" data-i18n="nav-about">About</a>
+        <a href="index.html#contact" class="nav__link" data-i18n="nav-contact">Contact</a>
+        <div class="lang-switch">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="tr">TR</button>
+        </div>
+      </div>
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html#projects" class="mobile-menu__link" data-i18n="nav-projects">Projects</a>
+    <a href="index.html#about" class="mobile-menu__link" data-i18n="nav-about">About</a>
+    <a href="index.html#contact" class="mobile-menu__link" data-i18n="nav-contact">Contact</a>
+    <div class="lang-switch lang-switch--mobile">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+      <button class="lang-btn" data-lang="tr">TR</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="project-page">
+
+    <div class="project-header">
+      <a href="index.html#projects" class="btn-back" data-i18n="proj-btn-back">&larr; Back to Home</a>
+      <h1 class="project-header__title">NoxčiynŽajničuö</h1>
+      <p class="hero__subtitle" style="margin-bottom: var(--space-md); font-size: var(--fs-lg);" data-i18n="proj-nb-subtitle">
+        Crowdsourced Literary Translation Platform
+      </p>
+      <div class="project-header__tags">
+        <span class="tag" data-i18n="tag-platform">Platform</span>
+        <span class="tag" data-i18n="tag-literary">Literary Translation</span>
+        <span class="tag" data-i18n="tag-fullstack">Full-Stack</span>
+      </div>
+    </div>
+
+    <div class="project-hero-media">
+      <img src="assets/nb/image1.png" alt="NoxčiynŽajničuö Platform">
+    </div>
+
+    <div class="project-section">
+      <h2 class="project-section__title" data-i18n="proj-sec-overview">Project Overview</h2>
+      <p data-i18n="proj-nb-overview">
+        I built this platform because there is a real shortage of books translated into Chechen. Machine translation alone can give you a rough draft, especially for literary texts, but it misses idioms, tone, and cultural context. At the same time, translating a whole book by yourself takes months. I wanted a space where a community could take a book, start from an automated draft, and collaboratively refine it paragraph by paragraph into something genuinely worth reading.
+      </p>
+    </div>
+
+    <div class="project-section">
+      <h2 class="project-section__title" data-i18n="proj-nb-how-title">How It Works</h2>
+      <p data-i18n="proj-nb-how-p">
+        You can upload a book (or prepare one with the included CLI tool), and the platform automatically detects chapters, breaks the text into aligned paragraphs, and seeds an initial draft. From there, readers can open a side-by-side bilingual reader, while contributors can jump into the translation workspace to propose better phrasing, maintain a shared glossary, and reuse consistent terms through translation memory. Instead of one person deciding everything, edits go through a reputation-weighted voting system—once a translation reaches quorum and confidence thresholds, it locks in as the canonical version. Finished books can be exported in EPUB, PDF, FB2, HTML, and standard localization formats like TMX and JSON.
+      </p>
+    </div>
+
+    <div class="project-section">
+      <h2 class="project-section__title" data-i18n="proj-nb-hood-title">Under the Hood</h2>
+      <p data-i18n="proj-nb-hood-p">
+        The backend is built with FastAPI and async SQLAlchemy on PostgreSQL, with Redis and Celery handling background tasks like consensus sweeps and book exports. Authentication uses HttpOnly JWT cookies with rotating refresh tokens, and sensitive user data is protected with AES-256-GCM encryption and blind indexing. The whole stack runs in Docker Compose with a lightweight vanilla JS frontend localized into English, Russian, and Chechen.
+      </p>
+    </div>
+
+    <div class="project-section">
+      <h2 class="project-section__title" data-i18n="proj-sec-gallery">Project Gallery</h2>
+      <div class="project-gallery" aria-label="NoxčiynŽajničuö screenshots">
+        <div class="project-gallery__stage">
+          <button type="button" class="project-gallery__nav project-gallery__nav--prev" aria-label="Previous screenshot">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <img class="project-gallery__img" src="assets/nb/image1.png" alt="NoxčiynŽajničuö Screenshot 1">
+          <button type="button" class="project-gallery__nav project-gallery__nav--next" aria-label="Next screenshot">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+        <div class="project-gallery__bar">
+          <span data-i18n="proj-gallery-hint">Use arrows or thumbnails to browse</span>
+          <span class="project-gallery__counter">1 / 6</span>
+        </div>
+        <div class="project-gallery__thumbs">
+          <button type="button" class="project-gallery__thumb active" data-src="assets/nb/image1.png" data-alt="NoxčiynŽajničuö Screenshot 1"><img src="assets/nb/image1.png" alt="Screenshot 1"></button>
+          <button type="button" class="project-gallery__thumb" data-src="assets/nb/image2.png" data-alt="NoxčiynŽajničuö Screenshot 2"><img src="assets/nb/image2.png" alt="Screenshot 2"></button>
+          <button type="button" class="project-gallery__thumb" data-src="assets/nb/image3.png" data-alt="NoxčiynŽajničuö Screenshot 3"><img src="assets/nb/image3.png" alt="Screenshot 3"></button>
+          <button type="button" class="project-gallery__thumb" data-src="assets/nb/image4.png" data-alt="NoxčiynŽajničuö Screenshot 4"><img src="assets/nb/image4.png" alt="Screenshot 4"></button>
+          <button type="button" class="project-gallery__thumb" data-src="assets/nb/image5.png" data-alt="NoxčiynŽajničuö Screenshot 5"><img src="assets/nb/image5.png" alt="Screenshot 5"></button>
+          <button type="button" class="project-gallery__thumb" data-src="assets/nb/image6.png" data-alt="NoxčiynŽajničuö Screenshot 6"><img src="assets/nb/image6.png" alt="Screenshot 6"></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-section">
+      <h2 class="project-section__title" data-i18n="proj-sec-tech">Technologies Used</h2>
+      <div class="tech-grid" style="margin-top: 10px;">
+        <div class="tech-item">FastAPI</div>
+        <div class="tech-item">PostgreSQL</div>
+        <div class="tech-item">SQLAlchemy (Async)</div>
+        <div class="tech-item">Redis &amp; Celery</div>
+        <div class="tech-item">Docker Compose</div>
+        <div class="tech-item">Vanilla JavaScript</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" style="margin-top: 40px;">
+    <div class="footer__content">
+      <span class="footer__text">
+        <span class="footer__bracket">{</span> <span data-i18n="footer-text">Built by Islam</span> <span
+          class="footer__bracket">}</span>
+      </span>
+      <span class="footer__year">© 2026</span>
+    </div>
+  </footer>
+
+  <script src="translations.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
