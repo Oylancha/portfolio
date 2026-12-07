@@ -3,7 +3,8 @@
 
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0f0d" />
   <title>Islam — Portfolio</title>
   <meta name="description"
     content="Islam's developer portfolio — showcasing projects in language learning, game development, and web design." />
@@ -114,8 +115,9 @@
       <!-- Project 1: NenanMott -->
       <article class="project-card" id="project-nenanmott">
         <div class="project-card__media">
-          <img src="assets/nenanmott-logo.jpg" alt="NenanMott app screenshot" />
-          <!-- <video src="assets/nenanmott.mp4" autoplay muted loop playsinline></video> -->
+          <a href="project-nenanmott.html" class="project-card__media-link" aria-label="Open NenanMott project page">
+            <img src="assets/nenanmott-logo.jpg" alt="NenanMott app screenshot" />
+          </a>
         </div>
         <div class="project-card__content">
           <div class="project-card__tags">
@@ -142,8 +144,9 @@
       <!-- Project 2: RoadCafe (bab) -->
       <article class="project-card" id="project-roadcafe">
         <div class="project-card__media">
-          <img src="assets/Byte.png" alt="RoadCafe game screenshot" />
-          <!-- <video src="assets/roadcafe.mp4" autoplay muted loop playsinline></video> -->
+          <a href="project-roadcafe.html" class="project-card__media-link" aria-label="Open RoadCafe project page">
+            <img src="assets/Byte.png" alt="RoadCafe game screenshot" />
+          </a>
         </div>
         <div class="project-card__content">
           <div class="project-card__tags">
@@ -152,8 +155,9 @@
           </div>
           <h3 class="project-card__title">RoadCafe</h3>
           <p class="project-card__desc" data-i18n="proj-roadcafe-desc">
-            An engaging road cafe game where players manage and build their own roadside cafe, serving customers and
-            growing their business in a fun, interactive environment.
+            A 3D roadside cafe sim my team of four built in Godot 4. You take orders, cook across different kitchen
+            stations, survive lunch and dinner rushes, track customer reviews on your in-game phone, and even brew secret
+            serums in a hidden basement lab.
           </p>
           <div class="project-card__links">
             <a href="project-roadcafe.html" class="project-card__link">
@@ -170,9 +174,9 @@
       <!-- Project 3: ikies.tr -->
       <article class="project-card" id="project-ikies">
         <div class="project-card__media">
-
-          <img src="assets/ikies-main.jpg" alt="ikies.tr website screenshot" />
-          <!-- <video src="assets/ikies.mp4" autoplay muted loop playsinline></video> -->
+          <a href="project-ikies.html" class="project-card__media-link" aria-label="Open ikies.tr project page">
+            <img src="assets/ikies-main.jpg" alt="ikies.tr website screenshot" />
+          </a>
         </div>
         <div class="project-card__content">
           <div class="project-card__tags">
@@ -181,8 +185,9 @@
           </div>
           <h3 class="project-card__title">ikies.tr</h3>
           <p class="project-card__desc" data-i18n="proj-ikies-desc">
-            A modern, professional business website built during an internship. Designed with a clean, user-friendly
-            interface to present the company's services and identity.
+            A full corporate site and internal admin system I built during my internship for İkies Elektronik in
+            Istanbul. Alongside the product catalog, PDF manuals, references, and quote cart, it has a custom PHP +
+            SQLite admin panel with a visual product-tree editor.
           </p>
           <div class="project-card__links">
             <a href="project-ikies.html" class="project-card__link">
@@ -199,9 +204,9 @@
       <!-- Project 4: Bulat -->
       <article class="project-card" id="project-bulat">
         <div class="project-card__media">
-
-          <img src="assets/bulat-pic.png" alt="Bulat website screenshot" />
-          <!-- <video src="assets/bulat.mp4" autoplay muted loop playsinline></video> -->
+          <a href="project-bulat.html" class="project-card__media-link" aria-label="Open Bulat's Website project page">
+            <img src="assets/bulat-pic.png" alt="Bulat website screenshot" />
+          </a>
         </div>
         <div class="project-card__content">
           <div class="project-card__tags">
@@ -210,8 +215,9 @@
           </div>
           <h3 class="project-card__title" data-i18n="proj-bulat-title">Bulat's Website</h3>
           <p class="project-card__desc" data-i18n="proj-bulat-desc">
-            A personal website designed and developed for my father, showcasing his professional profile and work with
-            an elegant, modern layout.
+            An architectural portfolio I built for my dad (Bulat. The architect.). It shows 12 of his residential,
+            Hi-Tech, classic, and hotel projects with floor plans, category filtering, dark/light themes, and an Apple
+            Liquid Glass design over floating blueprint geometry.
           </p>
           <div class="project-card__links">
             <a href="project-bulat.html" class="project-card__link">
@@ -228,7 +234,9 @@
       <!-- Project 5: NoxčiynŽajničuö -->
       <article class="project-card" id="project-nb">
         <div class="project-card__media">
-          <img src="assets/nb/image1.png" alt="NoxčiynŽajničuö platform screenshot" />
+          <a href="project-nb.html" class="project-card__media-link" aria-label="Open NoxčiynŽajničuö project page">
+            <img src="assets/nb/image1.png" alt="NoxčiynŽajničuö platform screenshot" />
+          </a>
         </div>
         <div class="project-card__content">
           <div class="project-card__tags">
@@ -247,14 +255,6 @@
                 <line x1="5" y1="12" x2="19" y2="12"></line>
                 <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
-            </a>
-            <a href="https://nb-phi-seven.vercel.app/" class="project-card__link project-card__link--primary" target="_blank" rel="noopener">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                <polyline points="15 3 21 3 21 9"></polyline>
-                <line x1="10" y1="14" x2="21" y2="3"></line>
-              </svg>
-              <span data-i18n="proj-link-live">Live Site</span>
             </a>
           </div>
         </div>

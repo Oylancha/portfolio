@@ -382,15 +382,11 @@ const nav = document.getElementById('nav');
 
 window.addEventListener('scroll', () => {
   const currentScroll = window.scrollY;
-
-  if (currentScroll > 100) {
-    nav.style.background = 'rgba(10, 15, 13, 0.9)';
-  } else {
-    nav.style.background = 'rgba(10, 15, 13, 0.7)';
+  if (nav) {
+    nav.classList.toggle('nav--scrolled', currentScroll > 80);
   }
-
   lastScroll = currentScroll;
-});
+}, { passive: true });
 
 
 /* ============================================
@@ -810,6 +806,35 @@ document.querySelectorAll('.project-gallery').forEach((gallery) => {
 
   if (prevBtn) prevBtn.addEventListener('click', () => showSlide(currentIndex - 1));
   if (nextBtn) nextBtn.addEventListener('click', () => showSlide(currentIndex + 1));
+
+  const stage = gallery.querySelector('.project-gallery__stage');
+  if (stage) {
+    let pointerStartX = null;
+    let pointerStartTime = 0;
+
+    stage.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('.project-gallery__nav')) return;
+      if (e.pointerType === 'mouse' && e.button !== 0) return;
+      pointerStartX = e.clientX;
+      pointerStartTime = performance.now();
+    });
+
+    stage.addEventListener('pointerup', (e) => {
+      if (pointerStartX === null) return;
+      const dx = e.clientX - pointerStartX;
+      const dt = Math.max(1, performance.now() - pointerStartTime);
+      const velocity = Math.abs(dx) / dt;
+      pointerStartX = null;
+
+      if (Math.abs(dx) >= 40 || (Math.abs(dx) >= 18 && velocity > 0.25)) {
+        showSlide(dx < 0 ? currentIndex + 1 : currentIndex - 1);
+      }
+    });
+
+    stage.addEventListener('pointercancel', () => {
+      pointerStartX = null;
+    });
+  }
 
   gallery.setAttribute('tabindex', '0');
   gallery.addEventListener('keydown', (e) => {

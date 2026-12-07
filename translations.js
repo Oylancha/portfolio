@@ -35,14 +35,14 @@ const translations = {
     "proj-nenanmott-desc": "NenanMott is an independent capstone project engineered to address the systematic lack of digital educational infrastructure for the Chechen language. The primary objective was to design an offline-first, highly responsive mobile architecture capable of handling complex spaced-repetition algorithms (SRS), dynamic multimedia generation (Text-to-Speech), and cross-orthography mappings (Cyrillic to Latin), all while maintaining a seamless user experience.",
 
     // Project: RoadCafe
-    "proj-roadcafe-desc": "An engaging road cafe game where players manage and build their own roadside cafe, serving customers and growing their business in a fun, interactive environment.",
+    "proj-roadcafe-desc": "A 3D roadside cafe sim my team of four built in Godot 4. You take orders, cook across different kitchen stations, survive lunch and dinner rushes, track customer reviews on your in-game phone, and even brew secret serums in a hidden basement lab.",
 
     // Project: ikies.tr
-    "proj-ikies-desc": "A modern, professional business website built during an internship. Designed with a clean, user-friendly interface to present the company's services and identity.",
+    "proj-ikies-desc": "A full corporate site and internal admin system I built during my internship for İkies Elektronik in Istanbul. Alongside the product catalog, PDF manuals, references, and quote cart, it has a custom PHP + SQLite admin panel with a visual product-tree editor.",
 
     // Project: Bulat
     "proj-bulat-title": "Bulat's Website",
-    "proj-bulat-desc": "A personal website designed and developed for my father, showcasing his professional profile and work with an elegant, modern layout.",
+    "proj-bulat-desc": "An architectural portfolio I built for my dad (Bulat. The architect.). It shows 12 of his residential, Hi-Tech, classic, and hotel projects with floor plans, category filtering, dark/light themes, and an Apple Liquid Glass design over floating blueprint geometry.",
 
     // Project: NoxčiynŽajničuö
     "proj-nb-subtitle": "Crowdsourced Literary Translation Platform",
@@ -125,14 +125,23 @@ const translations = {
     "proj-nenanmott-future-title": "Future Research Focus",
     "proj-nenanmott-future-p1": "The next evolution of this project involves migrating the external Hugging Face TTS microservice to an on-device, lightweight local inference model for 100% offline capability. I also plan to develop a custom NLP lemmatizer to detect Chechen word roots and expand data pipelines for other Caucasian languages.",
     
-    "proj-roadcafe-feat1": "Dynamic customer management and serving mechanics.",
-    "proj-roadcafe-feat2": "Cafe upgrades and business expansion options.",
-    
-    "proj-ikies-feat1": "Fully responsive design across all devices.",
-    "proj-ikies-feat2": "Optimized performance and fast load times for business users.",
-    
-    "proj-bulat-feat1": "Elegant portfolio layout showcasing architectural projects.",
-    "proj-bulat-feat2": "Custom contact forms and professional biography section.",
+    "proj-roadcafe-overview": "RoadCafe (originally titled Byte and Bite) started as a group project for an Applied Project Management class, built with three teammates using Godot 4 and GitHub branch workflows. Instead of another arcade party game, we wanted a first-person 3D roadside diner simulator where timing, multitasking, and customer reputation actually matter—and later we added a hidden twist underneath the normal restaurant loop.",
+    "proj-roadcafe-feat1": "<strong>3D Diner &amp; OOP Stations:</strong> First-person movement with dash and jump mechanics, raycast interaction, a 6-slot serving tray, and cooking stations (stoves, ovens, drink dispensers, and prep counters) built on one shared base counter class.",
+    "proj-roadcafe-feat2": "<strong>Live Day-Night Cycle &amp; Rush Hours:</strong> Shifts run from morning to late night with shifting sunlight and sky shaders, plus lunch and dinner rush hours when solo travelers and groups of up to four fill the diner.",
+    "proj-roadcafe-feat3": "<strong>Reviews, Phone UI &amp; Cafe Economy:</strong> Customers leave star ratings on an in-game pull-up phone that directly change tip multipliers and customer spawn rates, backed by an end-of-shift economics screen tracking profit, waste, and XP unlocks.",
+    "proj-roadcafe-feat4": "<strong>Secret Serum Brewing Lab:</strong> Beyond flipping burgers and pouring milkshakes, you can extract DNA samples and brew quirky or multi-day mutation serums—turning customers into shadows, gnomes, aliens, or werewolves, with an antidote ready for inspections.",
+
+    "proj-ikies-overview": "I built this full corporate website and internal management platform during my internship at İkies Elektronik in Istanbul—an engineering company that builds antenna de-icing control units and industrial RS485 sensors. They needed more than a static showcase: clients had to browse nested hardware catalogs, download PDF technical manuals, check company references, and request quotes, while staff needed an easy way to update the whole site without touching code.",
+    "proj-ikies-feat1": "<strong>Product Catalog &amp; Visual Hierarchy Tree:</strong> Products and sub-sensors are organized in a parent-child branch structure, complete with a zoomable visual node tree inside the admin panel so staff can rearrange systems visually.",
+    "proj-ikies-feat2": "<strong>PDF Manuals &amp; Quote Cart:</strong> Product pages support up to 20 high-resolution photos, downloadable technical PDF manuals, and an interactive quote cart that emails structured requests directly via PHPMailer.",
+    "proj-ikies-feat3": "<strong>Zero-Code Admin Panel &amp; Backups:</strong> Staff can add products, link corporate references, update hero banners, edit About copy, preview the Google Maps location, and export or restore full JSON backups with one click.",
+    "proj-ikies-feat4": "<strong>Portable PHP + SQLite Backend:</strong> Originally prototyped in Python and then rebuilt as a portable single-file PHP + SQLite (WAL mode) API so it runs reliably on standard shared hosting.",
+
+    "proj-bulat-overview": "I built this portfolio website for my father, Bulat, who is an architect. Rather than using a generic template, I wanted the site to feel like an actual architectural studio—calm Mineral Slate palettes in light and dark modes, subtle wireframe geometry drifting in the background, and a Liquid Glass interface where the focus stays on renders, floor plans, and structural thinking.",
+    "proj-bulat-feat1": "<strong>12 Projects &amp; Category Filter Dock:</strong> Visitors can filter across 12 residential and commercial projects—Hi-Tech cottages, classic villas, estates, and a multi-level apart-hotel.",
+    "proj-bulat-feat2": "<strong>Dedicated Project Pages &amp; Blueprints:</strong> Every project has its own detail page covering floor-by-floor layout logic, materials, renders, and technical plans, complete with a gallery lightbox.",
+    "proj-bulat-feat3": "<strong>Automated Static Site Generator:</strong> All 12 project pages and the main gallery are generated from a structured JSON file via a custom Python build script that automatically resolves image dimensions.",
+    "proj-bulat-feat4": "<strong>Liquid Glass UI &amp; Direct Contact:</strong> Features a floating capsule navbar, light/dark theme toggle, and one-tap pre-filled WhatsApp and Instagram inquiry links.",
 
     "proj-nb-overview": "I built this platform because there is a real shortage of books translated into Chechen. Machine translation alone can give you a rough draft, especially for literary texts, but it misses idioms, tone, and cultural context. At the same time, translating a whole book by yourself takes months. I wanted a space where a community could take a book, start from an automated draft, and collaboratively refine it paragraph by paragraph into something genuinely worth reading.",
     "proj-nb-how-title": "How It Works",
@@ -174,10 +183,10 @@ const translations = {
 
     // Project Descriptions
     "proj-nenanmott-desc": "NenanMott — независимый дипломный проект, созданный для решения проблемы нехватки цифровой образовательной инфраструктуры для чеченского языка. Главной целью стала разработка отзывчивой архитектуры с поддержкой офлайн-режима, способной обрабатывать алгоритмы интервального повторения (SRS), динамическую генерацию аудио (Text-to-Speech) и двустороннее сопоставление орфографии (кириллица и латиница) при сохранении плавного пользовательского опыта.",
-    "proj-roadcafe-desc": "Увлекательная игра о придорожном кафе, где игроки управляют и строят собственное кафе, обслуживая клиентов в веселой обстановке.",
-    "proj-ikies-desc": "Современный бизнес-сайт, созданный во время стажировки. Разработан с чистым интерфейсом для представления услуг компании.",
+    "proj-roadcafe-desc": "3D-симулятор придорожного кафе на Godot 4, который мы сделали командой из четырёх человек. Берёте заказы, готовите на разных станциях, переживаете обеденный и вечерний наплывы, следите за отзывами в телефоне и даже варите секретные сыворотки в подпольной лаборатории.",
+    "proj-ikies-desc": "Корпоративный сайт и внутренняя система управления для стамбульской компании İkies Elektronik, созданные во время стажировки. Кроме каталога оборудования, PDF-инструкций, референсов и корзины для запроса КП, здесь есть самописная админка на PHP и SQLite с визуальным деревом товаров.",
     "proj-bulat-title": "Сайт Булата",
-    "proj-bulat-desc": "Личный веб-сайт, разработанный для моего отца, демонстрирующий его профессиональный профиль и работу в элегантном дизайне.",
+    "proj-bulat-desc": "Архитектурное портфолио для моего отца (Bulat. The architect.). 12 проектов домов в стиле хай-тек, классических вилл, усадеб и апарт-отеля с поэтажными планами, фильтрами по стилю, светлой и тёмной темой и интерфейсом в стиле Apple Liquid Glass поверх чертёжной геометрии.",
     "proj-nb-subtitle": "Краудсорсинговая платформа для перевода книг",
     "proj-nb-card-desc": "Краудсорсинговая платформа для литературного перевода, где сообщество поэтапно дорабатывает автоматические черновики книг на чеченском языке через систему голосования с учётом репутации.",
 
@@ -258,14 +267,23 @@ const translations = {
     "proj-nenanmott-future-title": "Направления будущих исследований",
     "proj-nenanmott-future-p1": "Следующим этапом развития проекта станет перенос внешнего микросервиса TTS с Hugging Face на лёгкую локальную модель на устройстве для 100% автономной работы. Также планируется разработка собственного NLP-лемматизатора для определения корней чеченских слов и расширение пайплайнов данных для других кавказских языков.",
     
-    "proj-roadcafe-feat1": "Динамичное управление клиентами и механика обслуживания.",
-    "proj-roadcafe-feat2": "Возможности улучшения кафе и расширения бизнеса.",
-    
-    "proj-ikies-feat1": "Полностью адаптивный дизайн для всех устройств.",
-    "proj-ikies-feat2": "Оптимизированная производительность и быстрая загрузка.",
-    
-    "proj-bulat-feat1": "Элегантный макет портфолио, демонстрирующий архитектурные проекты.",
-    "proj-bulat-feat2": "Пользовательские формы связи и раздел профессиональной биографии.",
+    "proj-roadcafe-overview": "RoadCafe (изначально называлась Byte and Bite) начиналась как командный проект для предмета по управлению проектами — мы делали её вчетвером на Godot 4 с нормальным ветвлением и мержами на GitHub. Вместо обычной аркадной суеты хотелось сделать 3D-симулятор американского придорожного дайнера от первого лица, где важны тайминг, многозадачность и репутация заведения — а позже мы добавили под всем этим неожиданный секретный слой.",
+    "proj-roadcafe-feat1": "<strong>3D-дайнер и ООП-станции:</strong> Передвижение от первого лица с рывком и прыжком, взаимодействие через raycast, поднос на 6 слотов и кухонные станции (плиты, духовки, автоматы с напитками и стойки), унаследованные от единого базового класса.",
+    "proj-roadcafe-feat2": "<strong>Смена дня и ночи и часы пик:</strong> Смена идёт с утра до поздней ночи с изменением освещения и шейдеров неба, а в обед (12:00–14:00) и ужин (18:00–20:00) наплывают как одиночные путники, так и компании до четырёх человек.",
+    "proj-roadcafe-feat3": "<strong>Отзывы в телефоне и экономика:</strong> Посетители оставляют оценки со звёздами в игровом телефоне — они напрямую влияют на чаевые и поток гостей, а в конце смены открывается экран статистики с выручкой, расходами, потерями и прокачкой уровня.",
+    "proj-roadcafe-feat4": "<strong>Подпольная лаборатория сывороток:</strong> Помимо бургеров и милкшейков можно собирать образцы ДНК и варить безобидные или многодневные мутационные сыворотки — превращая гостей в теней, гномов, пришельцев или оборотней, но держа под рукой антидот на случай проверок.",
+
+    "proj-ikies-overview": "Этот корпоративный сайт и панель управления я сделал во время стажировки в стамбульской компании İkies Elektronik, которая производит промышленные системы антиобледенения антенн и датчики с интерфейсом RS485. Им был нужен не просто сайт-визитка: клиенты должны были ориентироваться в иерархии устройств и плат, скачивать PDF-инструкции, смотреть реализованные проекты и отправлять заявки, а сотрудники — легко обновлять весь сайт без программиста.",
+    "proj-ikies-feat1": "<strong>Каталог и визуальное дерево систем:</strong> Оборудование и дочерние датчики организованы в иерархии «родитель–потомок», а внутри админки есть масштабируемое интерактивное дерево узлов для наглядной настройки связей.",
+    "proj-ikies-feat2": "<strong>PDF-инструкции и корзина заявок:</strong> Карточки товаров поддерживают до 20 фото в высоком качестве, загрузку технических PDF-руководств и корзину коммерческих предложений с автоматической отправкой на почту через PHPMailer.",
+    "proj-ikies-feat3": "<strong>Админка без единой строчки кода и бэкапы:</strong> Сотрудники могут добавлять товары, связывать фирмы-референсы с выпущенными приборами, менять баннеры на главной, редактировать адрес с предпросмотром Google Maps и в один клик выгружать или восстанавливать JSON-бэкапы.",
+    "proj-ikies-feat4": "<strong>Лёгкий бэкенд на PHP + SQLite:</strong> Сначала серверная часть была написана на Python, но для простой установки на любой стандартный хостинг я перенёс её в компактное однофайловое API на PHP + SQLite (в режиме WAL).",
+
+    "proj-bulat-overview": "Этот сайт-портфолио я сделал для своего отца — архитектора Булата. Не хотелось брать скучный шаблон: хотелось, чтобы сайт сам ощущался как архитектурная мастерская. Спокойные минеральные оттенки в светлой и тёмной темах, плавающая на фоне чертёжная геометрия и интерфейс Liquid Glass, где всё внимание остаётся на рендерах, планировках и архитектуре.",
+    "proj-bulat-feat1": "<strong>12 проектов и фильтр по стилям:</strong> На главной можно переключаться между 12 жилыми и коммерческими работами — от компактных коттеджей в стиле хай-тек и классических особняков до усадьбы и многоуровневого апарт-отеля.",
+    "proj-bulat-feat2": "<strong>Отдельные страницы и чертежи:</strong> У каждого объекта есть своя страница с разбором планировок по этажам, описанием материалов, галереей рендеров, чертежами и просмотром в лайтбоксе.",
+    "proj-bulat-feat3": "<strong>Автоматическая сборка на Python:</strong> Все 12 страниц проектов и главная галерея генерируются из единого JSON-файла через собственный Python-скрипт сборки, который заодно автоматически считывает размеры изображений.",
+    "proj-bulat-feat4": "<strong>Liquid Glass и быстрая связь:</strong> Плавающая стеклянная панель навигации, переключение светлой/тёмной темы и прямые кнопки связи в WhatsApp (с готовым текстом обращения) и Instagram.",
 
     "proj-nb-overview": "Я создал этот проект из-за острой нехватки книг на чеченском языке. Обычный машинный перевод даёт лишь черновик — особенно в художественной литературе, где теряются идиомы, интонация и контекст. При этом переводить целую книгу в одиночку слишком долго. Мне хотелось сделать площадку, где сообщество может взять книгу, оттолкнуться от автоматического черновика и вместе, абзац за абзацем, довести текст до живого и качественного литературного перевода.",
     "proj-nb-how-title": "Как это работает",
@@ -307,10 +325,10 @@ const translations = {
 
     // Project Descriptions
     "proj-nenanmott-desc": "NenanMott, Çeçence için dijital eğitim altyapısındaki sistematik eksikliği gidermek amacıyla geliştirilmiş bağımsız bir bitirme projesidir. Temel hedef; karmaşık aralıklı tekrar algoritmalarını (SRS), dinamik ses sentezini (Text-to-Speech) ve Kiril-Latin alfabe eşleştirmesini kesintisiz bir kullanıcı deneyimiyle sunan, çevrimdışı öncelikli ve yüksek performanslı bir mimari tasarlamaktı.",
-    "proj-roadcafe-desc": "Oyuncuların eğlenceli ve interaktif bir ortamda kendi yol kenarı kafelerini yönettikleri ve inşa ettikleri ilgi çekici bir oyun.",
-    "proj-ikies-desc": "Bir staj sırasında oluşturulan modern, profesyonel bir kurumsal web sitesi. Şirketin hizmetlerini ve kimliğini sunmak için temiz bir arayüzle tasarlandı.",
+    "proj-roadcafe-desc": "Dört kişilik ekibimizle Godot 4 üzerinde geliştirdiğimiz 3D yol kenarı kafe simülasyonu. Sipariş alıp farklı mutfak istasyonlarında yemek pişiriyor, öğle ve akşam yoğunluğunu yönetiyor, oyun içi telefondan müşteri yorumlarını takip ediyor ve gizli bir laboratuvarda serumlar bile üretebiliyorsunuz.",
+    "proj-ikies-desc": "Stajım sırasında İstanbul'daki İkies Elektronik için geliştirdiğim kurumsal web sitesi ve yönetim paneli. Ürün kataloğu, PDF kılavuzlar, referans takibi ve teklif sepetinin yanı sıra görsel ürün ağacı editörüne sahip özel bir PHP + SQLite yönetim paneli içeriyor.",
     "proj-bulat-title": "Bulat'ın Web Sitesi",
-    "proj-bulat-desc": "Babam için tasarlanıp geliştirilen, zarif ve modern bir düzen ile profesyonel profilini ve çalışmalarını sergileyen kişisel bir web sitesi.",
+    "proj-bulat-desc": "Mimar olan babam (Bulat. The architect.) için hazırladığım mimari portföy sitesi. High-Tech villalar, klasik konutlar ve otel dahil 12 projeyi kat planları, kategori filtreleri, açık/koyu tema ve yüzen teknik çizim geometrisi üzerindeki Liquid Glass tasarımıyla sunuyor.",
     "proj-nb-subtitle": "Topluluk Destekli Edebiyat Çeviri Platformu",
     "proj-nb-card-desc": "Bir topluluğun otomatik kitap taslaklarını paragraf paragraf tartışıp itibar ağırlıklı oylama ile Çeçenceye kazandırdığı iş birliğine dayalı edebiyat çeviri platformu.",
 
@@ -391,14 +409,23 @@ const translations = {
     "proj-nenanmott-future-title": "Gelecek Araştırma Odağı",
     "proj-nenanmott-future-p1": "Bu projenin bir sonraki aşaması, %100 çevrimdışı çalışabilirlik için harici Hugging Face TTS mikro servisini cihaz üzerinde çalışan hafif bir yerel çıkarım modeline taşımayı içeriyor. Ayrıca Çeçence kelime köklerini tespit eden özel bir NLP lemmatizer geliştirmeyi ve veri hatlarını diğer Kafkas dillerine genişletmeyi planlıyorum.",
     
-    "proj-roadcafe-feat1": "Dinamik müşteri yönetimi ve servis mekanikleri.",
-    "proj-roadcafe-feat2": "Kafe yükseltmeleri ve iş genişletme seçenekleri.",
-    
-    "proj-ikies-feat1": "Tüm cihazlarda tamamen duyarlı tasarım.",
-    "proj-ikies-feat2": "İş kullanıcıları için optimize edilmiş performans ve hızlı yükleme süreleri.",
-    
-    "proj-bulat-feat1": "Mimari projeleri sergileyen zarif portföy düzeni.",
-    "proj-bulat-feat2": "Özel iletişim formları ve profesyonel biyografi bölümü.",
+    "proj-roadcafe-overview": "RoadCafe (ilk adıyla Byte and Bite), Uygulamalı Proje Yönetimi dersi için dört kişilik bir ekiple Godot 4 ve GitHub branch akışları kullanarak geliştirdiğimiz 3D bir Amerikan yol kenarı kafe simülasyonu. Sıradan bir parti oyunu yerine zamanlamanın, aynı anda birden fazla işi yönetmenin ve müşteri memnuniyetinin gerçekten önemli olduğu birinci şahıs bir deneyim kurduk — sonra da işin altına gizli bir mekanik ekledik.",
+    "proj-roadcafe-feat1": "<strong>3D Mekan &amp; OOP İstasyonlar:</strong> Koşma/atılma ve zıplama mekanikleri, raycast etkileşimi, 6 bölmeli servis tepsisi ve ortak bir temel sınıftan türetilen ocak, fırın, içecek makinesi ve hazırlık tezgahları.",
+    "proj-roadcafe-feat2": "<strong>Canlı Gece-Gündüz Döngüsü &amp; Yoğun Saatler:</strong> Vardiyalar sabahtan gece yarısına kadar değişen güneş ışığı ve gökyüzü shader'larıyla ilerler; öğle (12:00–14:00) ve akşam (18:00–20:00) saatlerinde hem tekli müşteriler hem de 4 kişiye kadar gruplar mekanı doldurur.",
+    "proj-roadcafe-feat3": "<strong>Telefon Yorumları &amp; Kafe Ekonomisi:</strong> Müşterilerin oyun içi telefona bıraktığı yıldızlı yorumlar bahşişleri ve müşteri geliş hızını doğrudan etkiler; vardiya sonunda ise kâr, israf ve seviye kilidi ekranı açılır.",
+    "proj-roadcafe-feat4": "<strong>Gizli Serum Laboratuvarı:</strong> Burger ve milkshake hazırlamanın yanında DNA örnekleri toplayıp eğlenceli veya çok günlü mutasyon serumları üretebiliyorsunuz — müşterileri gölgeye, cüceye, uzaylıya ya da kurtadama dönüştürüp denetimler için panzehri hazır tutabiliyorsunuz.",
+
+    "proj-ikies-overview": "Bu kurumsal web sitesini ve dahili yönetim sistemini İstanbul'da anten buz önleme (de-icing) kontrol üniteleri ve endüstriyel RS485 sensörler üreten İkies Elektronik'teki stajım sırasında sıfırdan geliştirdim. Statik bir tanıtım sitesinden fazlası gerekiyordu: müşteriler alt sensör hiyerarşilerini inceleyebilmeli, teknik PDF kılavuzları indirebilmeli, referansları görebilmeli ve teklif sepetinden talep gönderebilmeli; ekip ise kod bilmeden tüm siteyi yönetebilmeliydi.",
+    "proj-ikies-feat1": "<strong>Ürün Kataloğu &amp; Görsel Ürün Ağacı:</strong> Ana üniteler ve bağlı sensörler/kartlar ebeveyn-alt ürün hiyerarşisinde tutuluyor; admin panelindeki yakınlaştırılabilir görsel ağaç üzerinden bağlantılar kolayca düzenlenebiliyor.",
+    "proj-ikies-feat2": "<strong>PDF Kılavuzlar &amp; Teklif Sepeti:</strong> Ürün sayfaları 20'ye kadar yüksek çözünürlüklü görsel, tek tıkla indirilebilen teknik PDF dokümanları ve PHPMailer ile doğrudan şirkete mail atan bir teklif sepeti içeriyor.",
+    "proj-ikies-feat3": "<strong>Kodsuz Admin Paneli &amp; Tek Tık Yedekleme:</strong> Ekip yeni ürün ekleyebiliyor, referans firmaları üretilen cihazlarla eşleştirebiliyor, ana sayfa görsellerini, Hakkımızda metnini ve Google Haritalar konum önizlemesini güncelleyip JSON yedeği alıp geri yükleyebiliyor.",
+    "proj-ikies-feat4": "<strong>Taşınabilir PHP + SQLite Altyapısı:</strong> İlk olarak Python ile geliştirilen arka uç, standart paylaşımlı sunucularda da sorunsuz çalışması için tek dosyalı taşınabilir bir PHP + SQLite (WAL modu) API'sine taşındı.",
+
+    "proj-bulat-overview": "Bu portföy sitesini mimar olan babam Bulat için hazırladım. Hazır bir şablon kullanmak yerine sitenin doğrudan bir mimarlık stüdyosu gibi hissettirmesini istedim: açık ve koyu temada sakin Mineral Slate renk paletleri, arka planda süzülen teknik çizim geometrisi ve odak noktasını render'larda, kat planlarında ve mimari düşüncede tutan bir Liquid Glass arayüz.",
+    "proj-bulat-feat1": "<strong>12 Proje &amp; Kategori Filtresi:</strong> Ziyaretçiler High-Tech konutlar, klasik villalar, malikaneler ve çok katlı bir apart otel dahil 12 konut ve ticari proje arasında akıcı şekilde filtreleme yapabiliyor.",
+    "proj-bulat-feat2": "<strong>Özel Proje Sayfaları &amp; Kat Planları:</strong> Her projenin kendi detay sayfası bulunuyor; kat kat planlama mantığı, malzeme seçimleri, render'lar, teknik çizimler ve tam ekran görsel galerisi içeriyor.",
+    "proj-bulat-feat3": "<strong>Python Tabanlı Otomatik Oluşturucu:</strong> 12 proje sayfası ve ana galeri, görsellerin piksel boyutlarını otomatik algılayan özel bir Python build script'i ile tek bir JSON veri dosyasından üretiliyor.",
+    "proj-bulat-feat4": "<strong>Liquid Glass Arayüz &amp; Hızlı İletişim:</strong> Yüzen kapsül navigasyon çubuğu, açık/koyu tema geçişi ve proje detayını hazır mesajla ileten WhatsApp ile Instagram bağlantıları sunuyor.",
 
     "proj-nb-overview": "Bu platformu Çeçenceye çevrilmiş kitapların ciddi eksikliğinden dolayı geliştirdim. Makine çevirisi tek başına yalnızca kaba bir taslak sunuyor; özellikle edebi metinlerde deyimler, üslup ve kültürel bağlam kayboluyor. Öte yandan bir kitabı tek başına çevirmek aylar sürüyor. Ben de bir topluluğun kitabı otomatik bir taslaktan alıp paragraf paragraf tartışarak gerçekten okunabilir bir esere dönüştürebileceği bir alan kurmak istedim.",
     "proj-nb-how-title": "Nasıl Çalışır",

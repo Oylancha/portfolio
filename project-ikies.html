@@ -3,7 +3,8 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a0f0d">
   <title>ikies.tr Project | Islam's Portfolio</title>
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,30 +70,37 @@
 
     <div class="project-section">
       <h2 class="project-section__title" data-i18n="proj-sec-overview">Project Overview</h2>
-      <p data-i18n="proj-ikies-desc">
-        A modern, professional business website built during an internship. Designed with a clean, user-friendly
-        interface to present the company's services and identity.
+      <p data-i18n="proj-ikies-overview">
+        I built this full corporate website and internal management platform during my internship at İkies Elektronik in
+        Istanbul—an engineering company that builds antenna de-icing control units and industrial RS485 sensors. They
+        needed something much more capable than a static brochure: clients had to browse complex product hierarchies,
+        download technical PDF manuals, check company references, and request hardware quotes, while non-technical staff
+        needed a simple way to manage everything themselves.
       </p>
     </div>
 
     <div class="project-section">
       <h2 class="project-section__title" data-i18n="proj-sec-features">Key Features</h2>
       <ul class="project-features-list">
-        <li data-i18n="proj-ikies-feat1">Fully responsive design across all devices.</li>
-        <li data-i18n="proj-ikies-feat2">Optimized performance and fast load times for business users.</li>
+        <li data-i18n="proj-ikies-feat1"><strong>Product Catalog &amp; Visual Hierarchy Tree:</strong> Products and sub-sensors are organized in a parent-child branch structure, complete with a zoomable visual node tree inside the admin panel so staff can rearrange systems visually.</li>
+        <li data-i18n="proj-ikies-feat2"><strong>PDF Manuals &amp; Quote Cart:</strong> Dedicated product pages support up to 20 high-res photos, downloadable technical PDF manuals, and an interactive quote cart that emails structured requests directly via PHPMailer.</li>
+        <li data-i18n="proj-ikies-feat3"><strong>Zero-Code Admin Panel &amp; Backups:</strong> Staff can add products, link defense/telecom references, update hero banners, edit About copy, preview the Google Maps location, and export or restore full JSON backups without touching code.</li>
+        <li data-i18n="proj-ikies-feat4"><strong>Lightweight PHP + SQLite Backend:</strong> Built first as a Python backend and then ported to a portable single-file PHP + SQLite (WAL mode) API so it deploys cleanly on standard shared hosting.</li>
       </ul>
     </div>
 
     <div class="project-section">
       <h2 class="project-section__title" data-i18n="proj-sec-tech">Technologies Used</h2>
       <div class="tech-grid" style="margin-top: 10px;">
-        <div class="tech-item">HTML</div>
-        <div class="tech-item">CSS</div>
+        <div class="tech-item">HTML / CSS</div>
         <div class="tech-item">JavaScript</div>
+        <div class="tech-item">PHP</div>
+        <div class="tech-item">SQLite (WAL)</div>
+        <div class="tech-item">PHPMailer</div>
       </div>
 
       <div class="project-links">
-        <a href="https://ikies.tr" class="project-card__link" target="_blank" rel="noopener">
+        <a href="https://ikies.tr" class="project-card__link project-card__link--primary" target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
             <polyline points="15 3 21 3 21 9"></polyline>
