@@ -40,9 +40,9 @@ const translations = {
     // Project: ikies.tr
     "proj-ikies-desc": "A full corporate site and internal admin system I built during my internship for İkies Elektronik in Istanbul. Alongside the product catalog, PDF manuals, references, and quote cart, it has a custom PHP + SQLite admin panel with a visual product-tree editor.",
 
-    // Project: Bulat
-    "proj-bulat-title": "Bulat's Website",
-    "proj-bulat-desc": "An architectural portfolio I built for my dad (Bulat. The architect.). It shows 12 of his residential, Hi-Tech, classic, and hotel projects with floor plans, category filtering, dark/light themes, and an Apple Liquid Glass design over floating blueprint geometry.",
+    // Project: Bulat. The Architect
+    "proj-bulat-title": "Bulat. The Architect",
+    "proj-bulat-desc": "An architectural portfolio I built for my dad (Bulat. The Architect). Redesigned in a clean, minimalistic white-only gallery style—showcasing his residential cottages, Hi-Tech villas, classic estates, and commercial buildings with floor plans, category filtering, and a GitHub-backed admin panel.",
 
     // Project: NoxčiynŽajničuö
     "proj-nb-subtitle": "Crowdsourced Literary Translation Platform",
@@ -137,11 +137,11 @@ const translations = {
     "proj-ikies-feat3": "<strong>Zero-Code Admin Panel &amp; Backups:</strong> Staff can add products, link corporate references, update hero banners, edit About copy, preview the Google Maps location, and export or restore full JSON backups with one click.",
     "proj-ikies-feat4": "<strong>Portable PHP + SQLite Backend:</strong> Originally prototyped in Python and then rebuilt as a portable single-file PHP + SQLite (WAL mode) API so it runs reliably on standard shared hosting.",
 
-    "proj-bulat-overview": "I built this portfolio website for my father, Bulat, who is an architect. Rather than using a generic template, I wanted the site to feel like an actual architectural studio—calm Mineral Slate palettes in light and dark modes, subtle wireframe geometry drifting in the background, and a Liquid Glass interface where the focus stays on renders, floor plans, and structural thinking.",
-    "proj-bulat-feat1": "<strong>12 Projects &amp; Category Filter Dock:</strong> Visitors can filter across 12 residential and commercial projects—Hi-Tech cottages, classic villas, estates, and a multi-level apart-hotel.",
-    "proj-bulat-feat2": "<strong>Dedicated Project Pages &amp; Blueprints:</strong> Every project has its own detail page covering floor-by-floor layout logic, materials, renders, and technical plans, complete with a gallery lightbox.",
-    "proj-bulat-feat3": "<strong>Automated Static Site Generator:</strong> All 12 project pages and the main gallery are generated from a structured JSON file via a custom Python build script that automatically resolves image dimensions.",
-    "proj-bulat-feat4": "<strong>Liquid Glass UI &amp; Direct Contact:</strong> Features a floating capsule navbar, light/dark theme toggle, and one-tap pre-filled WhatsApp and Instagram inquiry links.",
+    "proj-bulat-overview": "I built this portfolio website for my father, Bulat, who is an architect (Bulat. The Architect). After trying heavier visual styles, I stripped everything back to a crisp, minimalistic white-only studio aesthetic (#FFFFFF canvas, clean contrast typography, sharp hairline buttons) so the renders, floor plans, and structural ideas stay front and center.",
+    "proj-bulat-feat1": "<strong>Minimalist White-Only Gallery &amp; Filters:</strong> Clean monochrome layout with category filtering across Hi-Tech houses, classic villas, estates, and commercial buildings like the Hotel \"Laram\" rooftop project.",
+    "proj-bulat-feat2": "<strong>Dedicated Project Pages &amp; Blueprints:</strong> Each project has its own detail page covering floor-by-floor logistics, architectural specs, high-res renders, technical plans, and a gallery lightbox viewer.",
+    "proj-bulat-feat3": "<strong>Browser Admin Panel &amp; Static Site Generator:</strong> Built both a Python build script and an in-browser admin console (admin.html) that regenerates pages from JSON and commits photos and updates straight to GitHub via its API.",
+    "proj-bulat-feat4": "<strong>Sharp Typography &amp; Direct Client Contact:</strong> Editorial top navigation, balanced type hierarchy, and one-tap pre-filled WhatsApp and Instagram inquiry links.",
 
     "proj-nb-overview": "I built this platform because there is a real shortage of books translated into Chechen. Machine translation alone can give you a rough draft, especially for literary texts, but it misses idioms, tone, and cultural context. At the same time, translating a whole book by yourself takes months. I wanted a space where a community could take a book, start from an automated draft, and collaboratively refine it paragraph by paragraph into something genuinely worth reading.",
     "proj-nb-how-title": "How It Works",
@@ -185,8 +185,8 @@ const translations = {
     "proj-nenanmott-desc": "NenanMott — независимый дипломный проект, созданный для решения проблемы нехватки цифровой образовательной инфраструктуры для чеченского языка. Главной целью стала разработка отзывчивой архитектуры с поддержкой офлайн-режима, способной обрабатывать алгоритмы интервального повторения (SRS), динамическую генерацию аудио (Text-to-Speech) и двустороннее сопоставление орфографии (кириллица и латиница) при сохранении плавного пользовательского опыта.",
     "proj-roadcafe-desc": "3D-симулятор придорожного кафе на Godot 4, который мы сделали командой из четырёх человек. Берёте заказы, готовите на разных станциях, переживаете обеденный и вечерний наплывы, следите за отзывами в телефоне и даже варите секретные сыворотки в подпольной лаборатории.",
     "proj-ikies-desc": "Корпоративный сайт и внутренняя система управления для стамбульской компании İkies Elektronik, созданные во время стажировки. Кроме каталога оборудования, PDF-инструкций, референсов и корзины для запроса КП, здесь есть самописная админка на PHP и SQLite с визуальным деревом товаров.",
-    "proj-bulat-title": "Сайт Булата",
-    "proj-bulat-desc": "Архитектурное портфолио для моего отца (Bulat. The architect.). 12 проектов домов в стиле хай-тек, классических вилл, усадеб и апарт-отеля с поэтажными планами, фильтрами по стилю, светлой и тёмной темой и интерфейсом в стиле Apple Liquid Glass поверх чертёжной геометрии.",
+    "proj-bulat-title": "Bulat. The Architect",
+    "proj-bulat-desc": "Архитектурное портфолио для моего отца (Bulat. The Architect). Переделано в чистом минималистичном белом стиле: дома в стиле хай-тек, классические виллы, усадьбы и коммерческие объекты с поэтажными планами, фильтрацией по категориям и админкой с публикацией в GitHub.",
     "proj-nb-subtitle": "Краудсорсинговая платформа для перевода книг",
     "proj-nb-card-desc": "Краудсорсинговая платформа для литературного перевода, где сообщество поэтапно дорабатывает автоматические черновики книг на чеченском языке через систему голосования с учётом репутации.",
 
@@ -279,11 +279,11 @@ const translations = {
     "proj-ikies-feat3": "<strong>Админка без единой строчки кода и бэкапы:</strong> Сотрудники могут добавлять товары, связывать фирмы-референсы с выпущенными приборами, менять баннеры на главной, редактировать адрес с предпросмотром Google Maps и в один клик выгружать или восстанавливать JSON-бэкапы.",
     "proj-ikies-feat4": "<strong>Лёгкий бэкенд на PHP + SQLite:</strong> Сначала серверная часть была написана на Python, но для простой установки на любой стандартный хостинг я перенёс её в компактное однофайловое API на PHP + SQLite (в режиме WAL).",
 
-    "proj-bulat-overview": "Этот сайт-портфолио я сделал для своего отца — архитектора Булата. Не хотелось брать скучный шаблон: хотелось, чтобы сайт сам ощущался как архитектурная мастерская. Спокойные минеральные оттенки в светлой и тёмной темах, плавающая на фоне чертёжная геометрия и интерфейс Liquid Glass, где всё внимание остаётся на рендерах, планировках и архитектуре.",
-    "proj-bulat-feat1": "<strong>12 проектов и фильтр по стилям:</strong> На главной можно переключаться между 12 жилыми и коммерческими работами — от компактных коттеджей в стиле хай-тек и классических особняков до усадьбы и многоуровневого апарт-отеля.",
-    "proj-bulat-feat2": "<strong>Отдельные страницы и чертежи:</strong> У каждого объекта есть своя страница с разбором планировок по этажам, описанием материалов, галереей рендеров, чертежами и просмотром в лайтбоксе.",
-    "proj-bulat-feat3": "<strong>Автоматическая сборка на Python:</strong> Все 12 страниц проектов и главная галерея генерируются из единого JSON-файла через собственный Python-скрипт сборки, который заодно автоматически считывает размеры изображений.",
-    "proj-bulat-feat4": "<strong>Liquid Glass и быстрая связь:</strong> Плавающая стеклянная панель навигации, переключение светлой/тёмной темы и прямые кнопки связи в WhatsApp (с готовым текстом обращения) и Instagram.",
+    "proj-bulat-overview": "Этот сайт-портфолио я сделал для своего отца — архитектора Булата (Bulat. The Architect). После экспериментов с более тяжёлым оформлением я убрал всё лишнее и перевёл сайт в строгий минималистичный белый стиль: чистый белый фон (#FFFFFF), тонкие контрастные линии и острая геометрия кнопок, чтобы всё внимание оставалось на рендерах, планировках и самой архитектуре.",
+    "proj-bulat-feat1": "<strong>Минималистичная белая галерея и фильтры:</strong> Чистый монохромный интерфейс с фильтрацией по направлениям — коттеджи хай-тек, классические особняки, усадьбы и коммерческие здания вроде отеля «Laram».",
+    "proj-bulat-feat2": "<strong>Страницы проектов и чертежи:</strong> У каждого объекта есть своя страница с разбором планировок по этажам, характеристиками, рендерами в высоком качестве, чертежами и просмотром в лайтбоксе.",
+    "proj-bulat-feat3": "<strong>Браузерная админ-панель и статический генератор:</strong> Написаны Python-скрипт сборки и веб-админка (admin.html), которая генерирует страницы проектов из JSON и пушит новые фото и изменения напрямую в GitHub через API.",
+    "proj-bulat-feat4": "<strong>Строгая типографика и быстрая связь:</strong> Лаконичная верхняя навигация, выверенная иерархия шрифтов и прямые кнопки связи с готовым шаблоном сообщения в WhatsApp и Instagram.",
 
     "proj-nb-overview": "Я создал этот проект из-за острой нехватки книг на чеченском языке. Обычный машинный перевод даёт лишь черновик — особенно в художественной литературе, где теряются идиомы, интонация и контекст. При этом переводить целую книгу в одиночку слишком долго. Мне хотелось сделать площадку, где сообщество может взять книгу, оттолкнуться от автоматического черновика и вместе, абзац за абзацем, довести текст до живого и качественного литературного перевода.",
     "proj-nb-how-title": "Как это работает",
@@ -327,8 +327,8 @@ const translations = {
     "proj-nenanmott-desc": "NenanMott, Çeçence için dijital eğitim altyapısındaki sistematik eksikliği gidermek amacıyla geliştirilmiş bağımsız bir bitirme projesidir. Temel hedef; karmaşık aralıklı tekrar algoritmalarını (SRS), dinamik ses sentezini (Text-to-Speech) ve Kiril-Latin alfabe eşleştirmesini kesintisiz bir kullanıcı deneyimiyle sunan, çevrimdışı öncelikli ve yüksek performanslı bir mimari tasarlamaktı.",
     "proj-roadcafe-desc": "Dört kişilik ekibimizle Godot 4 üzerinde geliştirdiğimiz 3D yol kenarı kafe simülasyonu. Sipariş alıp farklı mutfak istasyonlarında yemek pişiriyor, öğle ve akşam yoğunluğunu yönetiyor, oyun içi telefondan müşteri yorumlarını takip ediyor ve gizli bir laboratuvarda serumlar bile üretebiliyorsunuz.",
     "proj-ikies-desc": "Stajım sırasında İstanbul'daki İkies Elektronik için geliştirdiğim kurumsal web sitesi ve yönetim paneli. Ürün kataloğu, PDF kılavuzlar, referans takibi ve teklif sepetinin yanı sıra görsel ürün ağacı editörüne sahip özel bir PHP + SQLite yönetim paneli içeriyor.",
-    "proj-bulat-title": "Bulat'ın Web Sitesi",
-    "proj-bulat-desc": "Mimar olan babam (Bulat. The architect.) için hazırladığım mimari portföy sitesi. High-Tech villalar, klasik konutlar ve otel dahil 12 projeyi kat planları, kategori filtreleri, açık/koyu tema ve yüzen teknik çizim geometrisi üzerindeki Liquid Glass tasarımıyla sunuyor.",
+    "proj-bulat-title": "Bulat. The Architect",
+    "proj-bulat-desc": "Mimar olan babam için hazırladığım portföy sitesi (Bulat. The Architect). Tamamen beyaz, sade ve minimalist bir galeri anlayışıyla yeniden tasarlandı—High-Tech villalar, klasik konutlar, malikaneler ve ticari yapıları kat planları, kategori filtreleri ve GitHub üzerinden yayın yapan admin paneliyle sunuyor.",
     "proj-nb-subtitle": "Topluluk Destekli Edebiyat Çeviri Platformu",
     "proj-nb-card-desc": "Bir topluluğun otomatik kitap taslaklarını paragraf paragraf tartışıp itibar ağırlıklı oylama ile Çeçenceye kazandırdığı iş birliğine dayalı edebiyat çeviri platformu.",
 
@@ -421,11 +421,11 @@ const translations = {
     "proj-ikies-feat3": "<strong>Kodsuz Admin Paneli &amp; Tek Tık Yedekleme:</strong> Ekip yeni ürün ekleyebiliyor, referans firmaları üretilen cihazlarla eşleştirebiliyor, ana sayfa görsellerini, Hakkımızda metnini ve Google Haritalar konum önizlemesini güncelleyip JSON yedeği alıp geri yükleyebiliyor.",
     "proj-ikies-feat4": "<strong>Taşınabilir PHP + SQLite Altyapısı:</strong> İlk olarak Python ile geliştirilen arka uç, standart paylaşımlı sunucularda da sorunsuz çalışması için tek dosyalı taşınabilir bir PHP + SQLite (WAL modu) API'sine taşındı.",
 
-    "proj-bulat-overview": "Bu portföy sitesini mimar olan babam Bulat için hazırladım. Hazır bir şablon kullanmak yerine sitenin doğrudan bir mimarlık stüdyosu gibi hissettirmesini istedim: açık ve koyu temada sakin Mineral Slate renk paletleri, arka planda süzülen teknik çizim geometrisi ve odak noktasını render'larda, kat planlarında ve mimari düşüncede tutan bir Liquid Glass arayüz.",
-    "proj-bulat-feat1": "<strong>12 Proje &amp; Kategori Filtresi:</strong> Ziyaretçiler High-Tech konutlar, klasik villalar, malikaneler ve çok katlı bir apart otel dahil 12 konut ve ticari proje arasında akıcı şekilde filtreleme yapabiliyor.",
-    "proj-bulat-feat2": "<strong>Özel Proje Sayfaları &amp; Kat Planları:</strong> Her projenin kendi detay sayfası bulunuyor; kat kat planlama mantığı, malzeme seçimleri, render'lar, teknik çizimler ve tam ekran görsel galerisi içeriyor.",
-    "proj-bulat-feat3": "<strong>Python Tabanlı Otomatik Oluşturucu:</strong> 12 proje sayfası ve ana galeri, görsellerin piksel boyutlarını otomatik algılayan özel bir Python build script'i ile tek bir JSON veri dosyasından üretiliyor.",
-    "proj-bulat-feat4": "<strong>Liquid Glass Arayüz &amp; Hızlı İletişim:</strong> Yüzen kapsül navigasyon çubuğu, açık/koyu tema geçişi ve proje detayını hazır mesajla ileten WhatsApp ile Instagram bağlantıları sunuyor.",
+    "proj-bulat-overview": "Bu portföy sitesini mimar olan babam Bulat için geliştirdim (Bulat. The Architect). Daha ağır görsel stilleri denedikten sonra fazlalıkları kaldırıp tamamen beyaz, sade ve keskin hatlı minimalist bir stüdyo tasarımına geçtim (#FFFFFF zemin, net kontrast tipografi ve ince çerçeveli butonlar); böylece tüm odak render'larda, kat planlarında ve mimari düşüncede kalıyor.",
+    "proj-bulat-feat1": "<strong>Minimalist Beyaz Galeri &amp; Filtreler:</strong> High-Tech evler, klasik konutlar, malikaneler ve Hotel \"Laram\" gibi ticari projeler arasında akıcı kategori filtrelemesi sunan monokrom arayüz.",
+    "proj-bulat-feat2": "<strong>Detaylı Proje Sayfaları &amp; Planlar:</strong> Her proje için kat kat yerleşim mantığını, teknik özellikleri, yüksek çözünürlüklü render'ları, çizimleri ve tam ekran galeri görüntüleyicisini sunan özel sayfalar.",
+    "proj-bulat-feat3": "<strong>Tarayıcı Admin Paneli &amp; Statik Oluşturucu:</strong> Projeleri JSON dosyasından üreten Python betiğinin yanında, doğrudan tarayıcıdan yeni görseller yükleyip GitHub API üzerinden siteyi güncelleyen bir admin paneli (admin.html) içeriyor.",
+    "proj-bulat-feat4": "<strong>Keskin Tipografi &amp; Hızlı İletişim:</strong> Sade üst gezinme çubuğu, dengeli tipografi hiyerarşisi ve müşteriler için hazır mesajlı tek tıkla WhatsApp ile Instagram iletişim bağlantıları.",
 
     "proj-nb-overview": "Bu platformu Çeçenceye çevrilmiş kitapların ciddi eksikliğinden dolayı geliştirdim. Makine çevirisi tek başına yalnızca kaba bir taslak sunuyor; özellikle edebi metinlerde deyimler, üslup ve kültürel bağlam kayboluyor. Öte yandan bir kitabı tek başına çevirmek aylar sürüyor. Ben de bir topluluğun kitabı otomatik bir taslaktan alıp paragraf paragraf tartışarak gerçekten okunabilir bir esere dönüştürebileceği bir alan kurmak istedim.",
     "proj-nb-how-title": "Nasıl Çalışır",
